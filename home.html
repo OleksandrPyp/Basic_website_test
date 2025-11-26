@@ -1,0 +1,8 @@
+{% extends 'pages/base.html' %}
+{% block content %}
+<div class="p-5 mb-4 bg-light rounded-3 text-center">
+    <h1 class="display-5 fw-bold">Welcome!</h1>
+    <p class="fs-4">This is your new Django site.</p>
+    <a href="{% url 'contact' %}" class="btn btn-primary btn-lg">Contact Us</a>
+</div>
+{% endblock %}
